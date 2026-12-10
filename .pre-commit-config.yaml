@@ -29,7 +29,7 @@ repos:
 
   # Keep the rev equal to LLVM_VERSION in versions.env
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: v23.1.3
+    rev: v23.1.5
     hooks:
       - id: clang-format
         name: clang-format
@@ -83,7 +83,7 @@ repos:
         stages: [pre-commit, manual]
 
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
       - id: shfmt
         name: shfmt
